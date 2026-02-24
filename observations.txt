@@ -1,0 +1,12 @@
+Test 1:
+Deleted files and immediately ran Recuva Deep Scan.
+All files recovered successfully.
+
+Test 2:
+Deleted files and copied a large movie file to overwrite space.
+Partial recovery observed.
+Some files corrupted.
+
+Observation:
+Recovery success depends on overwriting.
+NTFS shows better metadata recovery compared to FAT32.
